@@ -29,9 +29,9 @@ Meet the new powerful chat manager bot - now with best experiences from my devel
 - DotNetEnv - v3.1.1
 
 ## TODO
-- [] Finish bridge module
-- [] Finish modules communication logic
-- [] Start modules development
-- [] Create languages pack
-- [] Refactor code (?)
-- [] Resolve compilation solution with Dockerfile and .sln
+- [ ] Finish bridge module
+- [ ] Finish modules communication logic
+- [ ] Start modules development
+- [ ] Create languages pack
+- [ ] Refactor code (?)
+- [ ] Resolve compilation solution with Dockerfile and .sln
