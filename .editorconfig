@@ -1,0 +1,13 @@
+# Root-level .editorconfig file
+root = true
+
+[*.cs]
+# Brace style: K&R (brace on the same line)
+csharp_new_line_before_open_brace = none
+csharp_new_line_before_else = false
+csharp_new_line_before_catch = false
+csharp_new_line_before_finally = false
+
+# Optional: control indentation/spacing
+indent_style = space
+indent_size = 4

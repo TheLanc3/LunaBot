@@ -1,0 +1,22 @@
+# Ignore cache dir from source project
+src/bin/*
+src/obj/*
+src/output/*
+
+# Ignore cache dir from bridge library
+bridge/bin/*
+bridge/obj/*
+
+# Ignore cache dir from lang library
+lang/bin/*
+lang/obj/*
+
+#Ignore cache dir from models library
+models/bin/*
+models/obj/*
+
+# Ignore compiled sources
+output/*
+
+# Ignore sensetive data
+src/.env
